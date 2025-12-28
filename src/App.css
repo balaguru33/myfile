@@ -1,0 +1,7 @@
+.navbar{
+  display: flex;
+  justify-content: space-around;
+  background-color: antiquewhite;
+  color:black;
+  border: 1px solid grey;
+}
